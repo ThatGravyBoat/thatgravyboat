@@ -32,9 +32,3 @@ You can also contact me on Discord at @thatgravyboat
   <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=0o7l6ki4nbj69g9vvf0zojdi5&cover_image=true&theme=novatorem&show_offline=true&background_color=000000&bar_color=51d700&bar_color_cover=false"/>
 </p>
 <hr/>
-<h3 align="center">My statistics of what I've done on Github:</h3>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thatgravyboat&show_icons=true&theme=transparent&text_color=ffffff&bar_color_cover=true&icon_color=ffffff&border_color=ffffff&title_color=ffffff&hide_title=true&include_all_commits=true&hide_rank=true"/>
-  <br>
-</p>
-<hr/>
